@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software or build on this work, please cite it as below."
+type: software
+title: "Developing Alternatives to Value-at-Risk: A Two-Stage GARCH-EVT Expected Shortfall Framework for Medium-Term Equity Portfolios"
+abstract: >-
+  Python implementation of a two-stage GARCH(1,1) and Peaks-Over-Threshold
+  Extreme Value Theory framework for one-day Value-at-Risk and Expected
+  Shortfall forecasting on an equal-weighted book of 20 US large-cap equities
+  (2005-2024), with walk-forward backtesting, threshold and innovation
+  sensitivity, regime analysis, and a minimum-ES portfolio extension.
+authors:
+  - family-names: Ali
+    given-names: Amin
+    alias: amynalypk
+  - family-names: Madu
+    given-names: Mercy Onyinyechi
+    alias: Madu39627
+version: 1.0.0
+date-released: 2026-11-22
+repository-code: "https://github.com/Madu39627/var-alternatives-garch-evt-es"
+keywords:
+  - value-at-risk
+  - expected-shortfall
+  - GARCH
+  - extreme-value-theory
+  - peaks-over-threshold
+  - backtesting
+  - quantitative-finance
+references:
+  - type: report
+    title: "MScFE 690 Capstone Project Report (Module 7 Implement & Present)"
+    institution:
+      name: "WorldQuant University"
+    year: 2026
+    authors:
+      - family-names: Ali
+        given-names: Amin
+      - family-names: Madu
+        given-names: Mercy Onyinyechi
